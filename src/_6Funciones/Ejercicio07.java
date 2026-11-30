@@ -17,9 +17,11 @@ public class Ejercicio07 {
             if (esPalindromo(palabra)){
                 System.out.printf("La palabra '%s' si que es palindromo\n",
                         palabra);
+                //true
             }else{
                 System.out.printf("La palabra '%s' no es palindromo\n",
                         palabra);
+                //false
             }
 
             System.out.println(
