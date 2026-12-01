@@ -1,7 +1,5 @@
 package _6Funciones;
 
-import org.jetbrains.annotations.NotNull;
-
 import java.time.Year;
 import java.util.Scanner;
 
@@ -44,7 +42,7 @@ public class Ejercicio03 {
      * @param fecha  en formato dd/mm/aaaa
      * @return true o false
      */
-    public static boolean formatoFechaCorrecta(@org.jetbrains.annotations.NotNull String fecha){
+    public static boolean formatoFechaCorrecta(String fecha){
 
             boolean  formatoFechaCorrecto= true;  //reseteo variable
 
@@ -129,7 +127,7 @@ public class Ejercicio03 {
      * No comprueba errores. No devuelve nada.
      * @param fecha en formato dd/mm/aaaa
      */
-    public static void imprimirFechaLarga(@NotNull String fecha){
+    public static void imprimirFechaLarga(String fecha){
 
         String [] mesesAño={"","enero","febrero","marzo","abril","mayo",
                 "junio","julio","agosto","septiembre","octubre",

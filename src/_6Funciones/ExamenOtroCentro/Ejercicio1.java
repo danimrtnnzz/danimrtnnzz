@@ -11,7 +11,7 @@ public class Ejercicio1 {
         System.out.print("Dime un numero y lo buscaremos en la lista: ");
         int num = Integer.parseInt(teclado.nextLine());
 
-        int[] lista = {1,2,3,4,5,6,7,8,9,0};
+        int[] lista = {1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0};
 
         int posi = busqueda(num, lista);
 
